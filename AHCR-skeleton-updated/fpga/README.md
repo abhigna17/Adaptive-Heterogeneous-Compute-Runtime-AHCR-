@@ -1,0 +1,1 @@
+FPGA accelerator placeholder. Add Verilog/RTL designs here.

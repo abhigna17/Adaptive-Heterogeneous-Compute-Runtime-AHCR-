@@ -1,0 +1,1 @@
+React dashboard scaffold. Replace with create-react-app or Vite project.

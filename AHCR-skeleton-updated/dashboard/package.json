@@ -1,0 +1,9 @@
+{
+  "name": "ahcr-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Start script placeholder'",
+    "build": "echo 'Build script placeholder'"
+  }
+}
